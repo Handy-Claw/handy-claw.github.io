@@ -17,7 +17,7 @@
 <tr><td>Authorization tokens issued by Google</td><td>To act on the channel without asking the operator to sign in for every upload</td><td>The long-lived token is stored encrypted. Short-lived access tokens are kept in memory only.</td></tr>
 <tr><td>The channel's ID, name and basic details</td><td>To make sure the approved channel, and no other, is connected</td><td>The channel ID</td></tr>
 <tr><td>IDs, titles and descriptions of the videos on the channel, private ones included</td><td>To avoid publishing the same video twice</td><td>Nothing. They are compared in memory during the check.</td></tr>
-<tr><td>Details of each video the app uploaded: ID, link, title, description, category, publication time, processing status, privacy and audience settings</td><td>To confirm that the upload succeeded and matches what was approved</td><td>The video ID, link, publication time and processing status, plus a short note if something did not match</td></tr>
+<tr><td>Details of each video the app uploaded: ID, link, title, description, category, publication time, processing status, privacy and audience settings</td><td>To confirm that the upload succeeded and matches what was approved</td><td>The video ID, publication time and processing status, plus a short note if something did not match</td></tr>
 </tbody>
 </table></div>
 <p>While an upload is in progress, the app also stores the temporary upload address that YouTube provides, encrypted, so an interrupted upload can continue. It is removed when the upload is confirmed.</p>
@@ -28,29 +28,29 @@
 <p>The app's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
 
 <h2>Where it is kept, and how it is protected</h2>
-<p>The app runs on the operator's own computer, and we have no server that collects this data. The authorization token is stored outside the app's source code, encrypted by the operating system for the operator's account, with file access limited to that account and the system. The app sends data to Google only over encrypted connections.</p>
+<p>The app runs on the operator's own computer, and we have no server that collects this data. The authorization token and the stored YouTube details are kept in one folder outside the app's source code and publishing records. They are encrypted by the operating system for the operator's account, with file access limited to that account and the system. That folder is not included in any backup. The app sends data to Google only over encrypted connections.</p>
 
 <h2>Who receives it</h2>
 <ul>
 <li><strong>Google and YouTube</strong> receive the videos and their details when the app publishes them.</li>
-<li><strong>Telegram</strong> delivers the operator's private notifications, which contain the video's title, publishing status and YouTube link.</li>
-<li><strong>GitHub</strong> stores backups of the operator's computer in a private repository. The backups are encrypted before they leave the computer. They include the app's publishing records but not the authorization token.</li>
-<li><strong>Anthropic</strong> provides the AI assistant, Claude, that the operator uses to maintain and monitor the app. While doing that work, the assistant can process the app's publishing records. The authorization token is not provided to it.</li>
+<li><strong>Telegram</strong> delivers the operator's private notifications, which contain the title we wrote, the publishing status and a link to the channel.</li>
+<li><strong>GitHub</strong> stores backups of the operator's computer in a private repository. The backups are encrypted before they leave the computer. They include our own publishing records, but neither the authorization token nor the YouTube details listed above.</li>
+<li><strong>Anthropic</strong> provides the AI assistant, Claude, that the operator uses to maintain and monitor the app. While doing that work, the assistant can process the app's publishing records and the stored YouTube details. The authorization token is not provided to it.</li>
 </ul>
 <p>These services handle the data under their own terms. We also use Buffer to publish our videos on other platforms, but data the app obtains from Google is not sent to Buffer. We would otherwise disclose data only if the law required it.</p>
 
 <h2>How long it is kept</h2>
 <ul>
 <li>The authorization token is kept until access is revoked.</li>
-<li>The YouTube details in the publishing records are refreshed from YouTube at least every 30 days. If a video is no longer on YouTube, its details are deleted from the records.</li>
-<li>Our own records of what we published, such as the title we wrote and the date we sent it, are kept so that nothing is published twice.</li>
-<li>Encrypted backups are kept until the operator deletes them, so older versions can still contain earlier publishing records.</li>
+<li>The stored YouTube details are refreshed from YouTube at least every 30 days. If a video is no longer on YouTube, or its details cannot be refreshed in time, they are deleted.</li>
+<li>Our own records of what we published, such as the title we wrote, the date we sent it and whether it was published, are kept so that nothing is published twice.</li>
+<li>Encrypted backups are kept until the operator deletes them. They contain our own records, not the stored YouTube details, so refreshing or deleting those details leaves no older copy behind.</li>
 </ul>
 
 <h2>Revoking access and deleting data</h2>
 <p>The operator can end the app's access at any time in either of these ways:</p>
 <ul>
-<li>With the app's own revoke command, which cancels the authorization with Google immediately, then deletes the stored token and the YouTube details in the publishing records.</li>
+<li>With the app's own revoke command, which cancels the authorization with Google immediately, then deletes the stored token and all stored YouTube details.</li>
 <li>On the <a href="https://security.google.com/settings/security/permissions">Google security settings page</a>. The app can then no longer reach the channel, and we delete the stored token and the YouTube details within 7 days.</li>
 </ul>
 <p>Anyone who believes the app holds data about them can ask us to delete it through the contact link below, and we will do so within 7 days. Deleting data from the app does not remove anything from YouTube. Videos have to be deleted on YouTube itself.</p>
