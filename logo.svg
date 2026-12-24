@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Low-poly face with a neutral expression">
+  <g stroke-linejoin="round" stroke-width=".6">
+    <path fill="#f6c667" stroke="#f6c667" d="M60 6 28 18 60 38z"/>
+    <path fill="#f9d384" stroke="#f9d384" d="M60 6 92 18 60 38z"/>
+    <path fill="#eeb34e" stroke="#eeb34e" d="M28 18 8 50 60 38z"/>
+    <path fill="#f3bf5d" stroke="#f3bf5d" d="M92 18 112 50 60 38z"/>
+    <path fill="#e6a53f" stroke="#e6a53f" d="M8 50 14 86 60 66z"/>
+    <path fill="#efb653" stroke="#efb653" d="M8 50 60 38 60 66z"/>
+    <path fill="#e9ab45" stroke="#e9ab45" d="M112 50 60 38 60 66z"/>
+    <path fill="#dc9833" stroke="#dc9833" d="M112 50 106 86 60 66z"/>
+    <path fill="#d98f2c" stroke="#d98f2c" d="M14 86 42 112 60 66z"/>
+    <path fill="#e09c37" stroke="#e09c37" d="M42 112 78 112 60 66z"/>
+    <path fill="#cd8225" stroke="#cd8225" d="M106 86 78 112 60 66z"/>
+  </g>
+  <g fill="#23201c"><path d="M34 46h14v9H34zM72 46h14v9H72z"/><path d="M40 80h40v6H40z"/></g>
+</svg>

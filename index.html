@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Curious Deadpan Publisher</title>
+<meta name="description" content="The in-house tool that uploads Curious Deadpan's finished 3D animated Shorts to its own YouTube channel.">
+<link rel="canonical" href="https://handy-claw.github.io/">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site"><div class="wrap">
+<a class="brand" href="/"><img src="/logo.svg" alt="" width="32" height="32">Curious Deadpan Publisher</a>
+<nav aria-label="Main"><ul><li><a href="/" aria-current="page">Home</a></li><li><a href="/privacy.html">Privacy policy</a></li><li><a href="/terms.html">Terms of service</a></li></ul></nav>
+</div></header>
+<main id="main"><div class="wrap">
+<div class="hero">
+<div>
+<h1>Curious Deadpan Publisher</h1>
+<p class="lead">The in-house tool that uploads Curious Deadpan's finished 3D animated Shorts to its own YouTube channel, on a schedule, once each.</p>
+</div>
+<img src="/logo.svg" alt="" width="144" height="144">
+</div>
+
+<p><a href="https://www.youtube.com/@Curious_Deadpan">Curious Deadpan</a> makes short, original low-poly 3D animations. Curious Deadpan Publisher is the program that puts them online. The channel's operator runs it on their own computer. There is no public sign-up, and it refuses to connect to any other channel.</p>
+
+<h2>How a video gets published</h2>
+<ol>
+<li><strong>It checks the channel.</strong> Before every upload, it reads the titles and descriptions of the videos already on the channel. If the new video is already there, or the list cannot be read completely, it stops.</li>
+<li><strong>It uploads the video.</strong> The finished file goes to YouTube with its title, description, category and audience setting.</li>
+<li><strong>It confirms the result.</strong> It reads that video back from YouTube to make sure it was processed, is public and matches what was approved. The operator then gets a notification with the link.</li>
+</ol>
+
+<h2>Why it asks for Google permissions</h2>
+<p>The operator signs in with Google once and grants two YouTube permissions. The tool needs both and asks for nothing else.</p>
+<div class="table"><table>
+<thead><tr><th scope="col">Permission</th><th scope="col">What the tool does with it</th></tr></thead>
+<tbody>
+<tr><td><code>youtube.upload</code></td><td>Uploads finished videos to the Curious Deadpan channel, with their title, description and settings.</td></tr>
+<tr><td><code>youtube.readonly</code></td><td>Confirms that the right channel is connected, looks for duplicates before an upload, and checks the uploaded video afterwards.</td></tr>
+</tbody>
+</table></div>
+<p>It does not edit or delete videos, read or write comments, or collect information about viewers or subscribers.</p>
+
+<h2>How it treats Google data</h2>
+<p>Google user data is used only to publish and check the channel's own videos. It is never sold or used for advertising. The <a href="/privacy.html">privacy policy</a> lists exactly what is read, what is stored, who receives it and how to delete it. The <a href="/terms.html">terms of service</a> cover use of the tool.</p>
+
+<h2>Contact</h2>
+<p>Questions and complaints are welcome through the <a href="https://github.com/Handy-Claw/handy-claw.github.io/issues">contact page on GitHub</a>. Messages there are public, so please leave out personal information.</p>
+</div></main>
+<footer class="site"><div class="wrap">
+<p>Curious Deadpan Publisher uses YouTube API Services. It is an independent tool and is not affiliated with, or endorsed by, YouTube or Google.</p>
+<p><a href="/privacy.html">Privacy policy</a> · <a href="/terms.html">Terms of service</a> · <a href="https://github.com/Handy-Claw/handy-claw.github.io/issues">Contact</a></p>
+</div></footer>
+</body>
+</html>
